@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Lost Tooth Diary</title>
+  <meta name="description" content="Privacy Policy for Lost Tooth Diary. Data stays on the parent's device. No tracking of children.">
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a href="/losttoothdiary" class="brand">Lost Tooth Diary</a>
+      <nav>
+        <a href="/losttoothdiary/support">Support</a>
+        <a href="/losttoothdiary/privacy">Privacy</a>
+        <a href="/losttoothdiary/terms">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: TO BE FILLED ON LAUNCH · Operator: <strong>Pixite BV</strong>, operating as Atlas1m Studio · Registered in Belgium (BCE) · Contact: losttoothdiary@atlas1m.com</p>
+
+    <p>
+      Lost Tooth Diary (the "App") is designed with a simple principle: children's data should not be collected. This policy explains what the App does and does not do with any information it touches.
+    </p>
+
+    <h2>1. Who this app is for</h2>
+    <p>
+      The App is installed and used by a parent or legal guardian (a "Parent") to track a child's lost teeth. The App is not marketed to, advertised to, or designed for use by children directly. The App complies with Apple's Kids Category guidelines and the Children's Online Privacy Protection Act (COPPA, 15 U.S.C. §§ 6501 et seq.) where applicable.
+    </p>
+
+    <h2>2. What data the app stores locally</h2>
+    <p>The following is stored only on the Parent's device, in the app sandbox (SwiftData + iOS file system):</p>
+    <ul>
+      <li>Child's first name or nickname (entered by the Parent during onboarding).</li>
+      <li>Child's approximate age or birth year (optional, entered by the Parent).</li>
+      <li>Date a tooth was lost (entered by the Parent).</li>
+      <li>Optional photo attached to a tooth-loss entry (stored in the app sandbox, never uploaded).</li>
+      <li>Fairy letter text generated for each tooth (see Section 4).</li>
+    </ul>
+    <p>This data does not leave the device unless the Parent explicitly enables iCloud backup (Apple's iCloud, not ours) or manually exports a PDF or shares a letter.</p>
+
+    <h2>3. What data we collect on our servers</h2>
+    <p>
+      <strong>None that identifies a child.</strong> The App does not use an account system, a login, or a cloud database holding per-child records.
+    </p>
+    <p>We use three third-party services, each limited to the minimum necessary:</p>
+    <ul>
+      <li>
+        <strong>RevenueCat (purchase management)</strong> — receives an anonymous device-level identifier to manage in-app purchases and subscription entitlements. No name, no email, no child data. See RevenueCat's privacy policy at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.
+      </li>
+      <li>
+        <strong>Firebase Crashlytics (crash reports)</strong> — if the app crashes, a technical stack trace and anonymous device ID are sent to help us fix the bug. No personal data or child data is included. Can be disabled in Settings. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy page</a>.
+      </li>
+      <li>
+        <strong>Mixpanel (anonymous product analytics)</strong> — receives event names like "tooth_logged" or "paywall_shown" tied to an anonymous, app-level device identifier. No child name, no photo, no letter content. Can be disabled in Settings. See <a href="https://mixpanel.com/legal/privacy-policy/">mixpanel.com/legal/privacy-policy</a>.
+      </li>
+    </ul>
+
+    <h2>4. How fairy letters are generated</h2>
+    <p>
+      When a Parent taps "generate fairy letter", the App sends the following to Anthropic's Claude API: the child's first name or nickname, the tooth number or type, and the date lost. No photo, no email, no device identifier is sent to Anthropic beyond what is required for network routing. Anthropic does not train on API traffic (see <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>). The returned letter is stored on-device only.
+    </p>
+    <p>If the Parent has not entered a real name (e.g. uses "my kid"), no personal identifier is ever sent.</p>
+
+    <h2>5. What we never do</h2>
+    <ul>
+      <li>We never sell data. Ever.</li>
+      <li>We never share data with ad networks or data brokers.</li>
+      <li>We never display advertising inside the App.</li>
+      <li>We never use cross-app tracking (no IDFA, no third-party SDK used to track behavior across other apps).</li>
+      <li>We never access the device camera or photo library without an explicit Parent action (tapping the photo picker).</li>
+    </ul>
+
+    <h2>6. Parental rights</h2>
+    <p>Because data lives on the device, the Parent can at any time:</p>
+    <ul>
+      <li>Delete individual entries or the entire child profile from within the App.</li>
+      <li>Uninstall the App, which permanently removes all local data.</li>
+      <li>Disable analytics and crash reports from the App Settings screen.</li>
+    </ul>
+    <p>To request deletion of any third-party record associated with your device (RevenueCat, Mixpanel, Firebase), email us at <a href="mailto:losttoothdiary@atlas1m.com">losttoothdiary@atlas1m.com</a> and we will process the request within 30 days.</p>
+
+    <h2>7. Push notifications</h2>
+    <p>
+      The App may request permission to send local push notifications (e.g. a reminder to put a letter under the pillow). These notifications are scheduled on-device and are not pushed from a remote server in v1. If remote push is added in a future version, this policy will be updated and the new behavior will be disclosed before the feature is enabled.
+    </p>
+
+    <h2>8. Data retention</h2>
+    <p>
+      On-device data is retained until the Parent deletes it or uninstalls the App. Anonymous analytics events are retained per Mixpanel's default retention policy. Crash logs are retained per Firebase's default policy.
+    </p>
+
+    <h2>9. International users</h2>
+    <p>
+      The App is distributed globally through the Apple App Store. Data processed by Anthropic, Firebase, RevenueCat, and Mixpanel may be processed in the United States or other jurisdictions. Where the GDPR applies, the legal basis for our limited processing is legitimate interest in providing and improving the App service.
+    </p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>We will update the "Effective date" above and, for material changes, notify users in-app.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions, concerns, or data requests: <a href="mailto:losttoothdiary@atlas1m.com">losttoothdiary@atlas1m.com</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/losttoothdiary/privacy">Privacy</a>
+    <a href="/losttoothdiary/terms">Terms</a>
+    <a href="/losttoothdiary/support">Support</a>
+    <div style="margin-top:8px;">© Pixite BV, operating as Atlas1m Studio.</div>
+  </footer>
+</body>
+</html>
